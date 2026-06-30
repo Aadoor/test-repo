@@ -1,0 +1,6 @@
+/**
+ * localdatetime
+ */
+public class localdatetime {
+
+}
